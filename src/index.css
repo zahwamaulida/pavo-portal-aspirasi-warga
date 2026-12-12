@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-50 font-sans text-slate-800 antialiased; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-pavo-500 focus-visible:ring-offset-2 disabled:opacity-50; }
+  .btn-primary { @apply btn bg-pavo-700 text-white hover:bg-pavo-800; }
+  .btn-outline { @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50; }
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm placeholder:text-slate-400 focus:border-pavo-600 focus:outline-none focus:ring-2 focus:ring-pavo-600/20; }
+  .card { @apply rounded-xl border border-slate-200 bg-white shadow-card; }
+  .eyebrow { @apply text-[11px] font-bold uppercase tracking-widest text-pavo-600; }
+}
